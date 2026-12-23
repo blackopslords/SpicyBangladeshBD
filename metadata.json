@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Hale Architecture",
+  "description": "Independent architectural and interior practice designing civic libraries, coastal timber homes, and adaptive-reuse cultural spaces in Portland and Copenhagen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
